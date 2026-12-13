@@ -200,7 +200,7 @@ footer .c{margin-left:auto}
 <nav><div class="w">
   <a class="logo" href="#top" aria-label="Greenline home"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#00a86b"/><path d="M5 17h5l3-7 4 11 3-6h3" fill="none" stroke="#04170e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pn">Greenline</span></a>
   <div class="menu">
-    <a href="#features"><span class="th">ฟีเจอร์</span><span class="en">Features</span></a>
+    <a href="#features"><span class="th">Feature</span><span class="en">Features</span></a>
     <a href="#connect"><span class="th">เชื่อม Playwright</span><span class="en">Playwright</span></a>
     <a href="#pricing"><span class="th">ราคา</span><span class="en">Pricing</span></a>
     <a href="#faq"><span class="th">คำถาม</span><span class="en">FAQ</span></a>
@@ -215,18 +215,18 @@ footer .c{margin-left:auto}
 <main id="top">
 <div class="hero w">
   <h1><span class="th"><span class="nb">รู้ก่อนปล่อยงาน</span> <span class="nb">ว่าอะไรผ่าน</span> <span class="nb">อะไรยังพัง</span></span><span class="en">Know what passes before you ship</span></h1>
-  <p class="sub"><span class="th">Greenline รวมเทสต์เคสแบบ manual กับผลรัน Playwright จาก CI ไว้ในที่เดียว ทีมจึงตอบได้ทันทีว่ารีลีสนี้พร้อมหรือยัง</span><span class="en">Greenline puts your manual test cases and your Playwright results from CI in one place, so the team can say for certain whether a release is ready.</span></p>
+  <p class="sub"><span class="th">Greenline รวม Manual test case กับผล Run Playwright จาก CI ไว้ในที่เดียว ทีมจึงตอบได้ทันทีว่า Release นี้พร้อมหรือยัง</span><span class="en">Greenline puts your manual test cases and your Playwright results from CI in one place, so the team can say for certain whether a release is ready.</span></p>
   <div class="cta">
     <a class="btn" href="#early"><span class="th">เริ่มใช้ฟรี</span><span class="en">Start free</span></a>
     <a class="btn ghost" href="#connect"><span class="th">ดูวิธีเชื่อม Playwright</span><span class="en">See the Playwright setup</span></a>
   </div>
-  <p class="note"><span class="th">ไม่ต้องใช้บัตรเครดิต</span><span class="en">No credit card needed</span></p>
+  <p class="note"><span class="th">ไม่ต้องใช้ Credit card</span><span class="en">No credit card needed</span></p>
 </div>
 
 <div class="gl" role="img" aria-label="Sample test run: 428 tests, 412 passed, 7 flaky, 3 failed">
   <div class="ticks" id="ticks"></div>
   <div class="legend">
-    <span><span class="th">ทุกขีดคือหนึ่งเทสต์ในรอบรันตัวอย่าง</span><span class="en">Each mark is one test in a sample run</span></span>
+    <span><span class="th">ทุกขีดคือหนึ่ง Test ใน Run ตัวอย่าง</span><span class="en">Each mark is one test in a sample run</span></span>
     <span><b>412</b> <span class="th">ผ่าน</span><span class="en">passed</span>, <b class="y">7</b> flaky, <b class="r">3</b> <span class="th">ไม่ผ่าน</span><span class="en">failed</span></span>
   </div>
 </div>
@@ -234,11 +234,11 @@ footer .c{margin-left:auto}
 <div class="shot w">
   <div class="stage" id="stage" aria-label="Animated demo of a Greenline test run">
     <div class="app">
-      <header><span class="logo"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#00a86b"/><path d="M5 17h5l3-7 4 11 3-6h3" fill="none" stroke="#04170e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pn">Greenline</span></span><span class="crumb">checkout-web / <span class="th">ผลการรัน</span><span class="en">Runs</span> / #1482</span></header>
+      <header><span class="logo"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#00a86b"/><path d="M5 17h5l3-7 4 11 3-6h3" fill="none" stroke="#04170e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pn">Greenline</span></span><span class="crumb">checkout-web / <span class="th">Test runs</span><span class="en">Runs</span> / #1482</span></header>
       <div class="body">
         <aside id="side"></aside>
         <div class="main">
-          <div class="rh"><h3><span class="th">รอบรัน #1482 บน main</span><span class="en">Run #1482 on main</span></h3><span id="rstate"></span></div>
+          <div class="rh"><h3><span class="th">Run #1482 บน main</span><span class="en">Run #1482 on main</span></h3><span id="rstate"></span></div>
           <div class="nums" id="nums"></div>
           <div class="prog"><i id="prog"></i></div>
           <div class="tbl" id="tbl"></div>
@@ -249,14 +249,14 @@ footer .c{margin-left:auto}
       <div class="tabs" role="tablist" id="tabs"></div>
       <pre id="code" aria-live="off"></pre>
     </div>
-    <div class="toast" id="toast" role="status"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#00a86b"/><path d="M5 17h5l3-7 4 11 3-6h3" fill="none" stroke="#04170e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="th">รอบรัน #1482 เสร็จแล้ว ไม่ผ่าน 3 เทสต์ เปิดบั๊กใน Jira พร้อม trace ให้แล้ว</span><span class="en">Run #1482 finished with 3 failures. Bugs filed in Jira with traces attached.</span></span></div>
+    <div class="toast" id="toast" role="status"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#00a86b"/><path d="M5 17h5l3-7 4 11 3-6h3" fill="none" stroke="#04170e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><span class="th">Run #1482 เสร็จแล้ว ไม่ผ่าน 3 Test เปิด Bug ใน Jira พร้อม trace ให้แล้ว</span><span class="en">Run #1482 finished with 3 failures. Bugs filed in Jira with traces attached.</span></span></div>
     <button class="play" id="play" type="button" aria-label="Play demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="#04170e"/></svg></button>
-    <button class="pz" id="pz" type="button"><span class="th">หยุดเดโม</span><span class="en">Pause demo</span></button>
+    <button class="pz" id="pz" type="button"><span class="th">หยุด Demo</span><span class="en">Pause demo</span></button>
   </div>
 </div>
 <section class="s w" id="features">
-  <h2><span class="th"><span class="nb">เทสต์ manual</span> <span class="nb">กับ automation</span> <span class="nb">อยู่ด้วยกันเสียที</span></span><span class="en">Manual and automated tests, finally together</span></h2>
-  <p class="lede"><span class="th">เลิกเก็บเทสต์เคสใน Excel แล้วไปไล่หาผลใน log ของ CI ทุกอย่างที่ต้องใช้ตัดสินใจรีลีสอยู่ในหน้าเดียว</span><span class="en">Stop keeping cases in a spreadsheet and digging through CI logs for results. Everything you need for a release call is on one page.</span></p>
+  <h2><span class="th"><span class="nb">Manual</span> <span class="nb">กับ Automation</span> <span class="nb">อยู่ด้วยกันเสียที</span></span><span class="en">Manual and automated tests, finally together</span></h2>
+  <p class="lede"><span class="th">เลิกเก็บ Test case ใน Excel แล้วไปไล่หาผลใน log ของ CI ทุกอย่างที่ต้องใช้ตัดสินใจ Release อยู่ในหน้าเดียว</span><span class="en">Stop keeping cases in a spreadsheet and digging through CI logs for results. Everything you need for a release call is on one page.</span></p>
   <div class="feats" id="feats"></div>
 </section>
 
@@ -285,7 +285,7 @@ footer .c{margin-left:auto}
 
 <section class="s w" id="pricing">
   <h2><span class="th"><span class="nb">ใช้ฟรีวันนี้</span> <span class="nb">จ่ายน้อยเมื่อพร้อม</span></span><span class="en">Free now, fair price later</span></h2>
-  <p class="lede"><span class="th">ช่วงเปิดตัวใช้ได้ทุกฟีเจอร์โดยไม่เสียเงิน หลังจากนั้นแพ็กเกจ Pro ราคา 100 บาทต่อบัญชีต่อเดือน และเราจะแจ้งล่วงหน้าก่อนเริ่มเก็บเงิน</span><span class="en">Every feature is free during launch. After that, Pro costs 100 THB per account per month, and we will tell you well before billing starts.</span></p>
+  <p class="lede"><span class="th">ช่วงเปิดตัวใช้ได้ทุก Feature โดยไม่เสียเงิน หลังจากนั้น Pro plan ราคา 100 บาทต่อบัญชีต่อเดือน และเราจะแจ้งล่วงหน้าก่อนเริ่มเก็บเงิน</span><span class="en">Every feature is free during launch. After that, Pro costs 100 THB per account per month, and we will tell you well before billing starts.</span></p>
   <div class="plans" id="plans"></div>
 </section>
 
@@ -297,8 +297,8 @@ footer .c{margin-left:auto}
 </section>
 
 <div class="end" id="early"><div class="w">
-  <h2><span class="th"><span class="nb">ให้ทุกรีลีสของทีมคุณ</span> <span class="nb">เป็นเส้นสีเขียว</span></span><span class="en">Make every release a green line</span></h2>
-  <p><span class="th">ลงชื่อแล้วเราจะส่งลิงก์เข้าใช้งานให้ทางอีเมล</span><span class="en">Sign up and we will email you an access link.</span></p>
+  <h2><span class="th"><span class="nb">ให้ทุก Release ของทีมคุณ</span> <span class="nb">เป็นเส้นสีเขียว</span></span><span class="en">Make every release a green line</span></h2>
+  <p><span class="th">ลงชื่อแล้วเราจะส่ง Link เข้าใช้งานให้ทาง Email</span><span class="en">Sign up and we will email you an access link.</span></p>
   <form id="f" novalidate>
     <input id="email" type="email" autocomplete="email" required>
     <button class="btn" type="submit"><span class="th">เริ่มใช้ฟรี</span><span class="en">Start free</span></button>
@@ -309,7 +309,7 @@ footer .c{margin-left:auto}
 
 <footer><div class="w">
   <span class="logo"><svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#00a86b"/><path d="M5 17h5l3-7 4 11 3-6h3" fill="none" stroke="#04170e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="pn">Greenline</span></span>
-  <a href="#features"><span class="th">ฟีเจอร์</span><span class="en">Features</span></a>
+  <a href="#features"><span class="th">Feature</span><span class="en">Features</span></a>
   <a href="#pricing"><span class="th">ราคา</span><span class="en">Pricing</span></a>
   <a href="#faq"><span class="th">คำถาม</span><span class="en">FAQ</span></a>
   <span class="c">© 2026 <span class="pn">Greenline</span></span>
@@ -330,7 +330,7 @@ const sc=i=>Math.round(i*N/280);
 const F=new Set([37,151,233].map(sc)), K=new Set([12,88,119,170,201,247,263].map(sc));
 document.getElementById('ticks').innerHTML=Array.from({length:N},(_,i)=>`<i class="${F.has(i)?'f':K.has(i)?'k':''}" style="--i:${i}"></i>`).join('');
 
-document.getElementById('side').innerHTML=[['ภาพรวม','Overview'],['เทสต์เคส','Test cases'],['ผลการรัน','Runs',1],['แผนทดสอบ','Test plans'],['เทสต์ flaky','Flaky tests'],['รายงาน','Reports']]
+document.getElementById('side').innerHTML=[['ภาพรวม','Overview'],['Test case','Test cases'],['Test runs','Runs',1],['แผนทดสอบ','Test plans'],['Flaky test','Flaky tests'],['รายงาน','Reports']]
  .map(([a,b,on])=>`<a${on?' class="on"':''}>${t(a,b)}</a>`).join('');
 
 // ---- Animated demo (sample data) ----
@@ -345,7 +345,7 @@ const RUN=[
  ['checkout › shows VAT for TH','WebKit','2.6s','f'],
 ];
 const FINAL={p:412,f:3,k:7}, TOTAL=422;
-const LBL={q:t('รอคิว','Queued'),run:t('กำลังรัน','Running'),p:t('ผ่าน','Passed'),f:t('ไม่ผ่าน','Failed'),k:'Flaky'};
+const LBL={q:t('Queued','Queued'),run:t('Running','Running'),p:t('ผ่าน','Passed'),f:t('ไม่ผ่าน','Failed'),k:'Flaky'};
 const TABS=[
  ['checkout.spec.ts',`import { test, expect } from '@playwright/test';
 
@@ -399,7 +399,7 @@ const nums=frac=>{
   const v=k=>Math.round(FINAL[k]*frac);
   $('nums').innerHTML=[['',v('p'),'ผ่าน','Passed'],['r',v('f'),'ไม่ผ่าน','Failed'],['y',v('k'),'Flaky','Flaky']].map(([c,n,a,b])=>`<div class="${c}"><b>${n}</b>${t(a,b)}</div>`).join('');
   $('prog').style.width=(frac*100)+'%';
-  $('rstate').innerHTML=frac<1?t(`กำลังรันบน GitHub Actions ${Math.round(frac*TOTAL)} จาก ${TOTAL}`,`Running on GitHub Actions, ${Math.round(frac*TOTAL)} of ${TOTAL}`):t('เสร็จใน 6 นาที 12 วินาที','Finished in 6m 12s');
+  $('rstate').innerHTML=frac<1?t(`Running บน GitHub Actions ${Math.round(frac*TOTAL)} จาก ${TOTAL}`,`Running on GitHub Actions, ${Math.round(frac*TOTAL)} of ${TOTAL}`):t('เสร็จใน 6 นาที 12 วินาที','Finished in 6m 12s');
 };
 const reset=()=>{st={rows:RUN.map(()=>'q')};render();nums(0);$('toast').classList.remove('on');};
 const finalState=()=>{st={rows:RUN.map(r=>r[3])};render();nums(1);};
@@ -425,36 +425,36 @@ let userPaused=false;$('pz').addEventListener('click',()=>userPaused=true);
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!still&&!userPaused)play();else if(!e.isIntersecting)pause();}),{threshold:.35});
 io.observe(stage);
 document.getElementById('feats').innerHTML=[
- ['คลังเทสต์เคส','Test case library','เขียนขั้นตอนและผลที่คาดหวังได้เร็ว จัดกลุ่มตาม suite และ tag พร้อมประวัติการแก้ไขทุกครั้ง','Write steps and expected results fast, group them by suite and tag, and keep every edit in history.'],
- ['ผลรัน Playwright แบบสด','Live Playwright results','ผลขึ้นระหว่างที่ CI ยังรันอยู่ เปิด trace, screenshot และวิดีโอได้จากแถวที่พังโดยตรง','Results appear while CI is still running. Open the trace, screenshot or video straight from a failing row.'],
- ['จับเทสต์ flaky','Flaky test detection','ดูทุกการ retry ข้ามหลายรอบรัน แล้วแยกเทสต์ที่ผลไม่นิ่งออกจากบั๊กจริง','Retries are tracked across runs, so unstable tests are separated from real bugs.'],
- ['แผนทดสอบต่อรีลีส','Test plans per release','รวมเทสต์ manual และ automation ไว้ในแผนเดียว แล้วติดตามการ sign-off ได้ทันที','Put manual and automated cases in one plan and follow sign-off as it happens.'],
- ['ใช้ร่วมกันทั้งทีม','Shared by the whole team','QA เขียนเทสต์เคส นักพัฒนาดู trace ส่วนหัวหน้าทีมได้รายงานที่อ่านจบในหนึ่งนาที','QA writes the cases, developers read the traces, and leads get a report they can read in a minute.'],
- ['ต่อ Jira, Slack และ LINE','Jira, Slack and LINE','เปิดบั๊กใน Jira พร้อม trace และส่งสรุปผลรันเข้า Slack หรือกลุ่ม LINE ของทีม','File Jira bugs with the trace attached and send run summaries to Slack or your team’s LINE group.'],
+ ['คลัง Test case','Test case library','เขียนขั้นตอนและผลที่คาดหวังได้เร็ว จัดกลุ่มตาม suite และ tag พร้อมประวัติการแก้ไขทุกครั้ง','Write steps and expected results fast, group them by suite and tag, and keep every edit in history.'],
+ ['ผล Run Playwright แบบสด','Live Playwright results','ผลขึ้นระหว่างที่ CI ยัง Run อยู่ เปิด trace, screenshot และ Video ได้จากแถวที่พังโดยตรง','Results appear while CI is still running. Open the trace, screenshot or video straight from a failing row.'],
+ ['จับ Flaky test','Flaky test detection','ดูทุกการ retry ข้ามหลาย Run แล้วแยก Test ที่ผลไม่นิ่งออกจาก Bug จริง','Retries are tracked across runs, so unstable tests are separated from real bugs.'],
+ ['แผนทดสอบต่อ Release','Test plans per release','รวม Test manual และ automation ไว้ในแผนเดียว แล้วติดตามการ sign-off ได้ทันที','Put manual and automated cases in one plan and follow sign-off as it happens.'],
+ ['ใช้ร่วมกันทั้งทีม','Shared by the whole team','QA เขียน Test case นักพัฒนาดู trace ส่วนหัวหน้าทีมได้รายงานที่อ่านจบในหนึ่งนาที','QA writes the cases, developers read the traces, and leads get a report they can read in a minute.'],
+ ['ต่อ Jira, Slack และ LINE','Jira, Slack and LINE','เปิด Bug ใน Jira พร้อม trace และส่งสรุปผล Run เข้า Slack หรือกลุ่ม LINE ของทีม','File Jira bugs with the trace attached and send run summaries to Slack or your team’s LINE group.'],
 ].map(([a,b,c,d])=>`<article><h3>${t(a,b)}</h3><p>${t(c,d)}</p></article>`).join('');
 
 document.getElementById('steps').innerHTML=[
- ['ติดตั้ง reporter','Install the reporter','เพิ่ม npm package หนึ่งตัวและ API key โดยไม่ต้องแก้เทสต์เดิม','Add one npm package and an API key. Your existing tests stay as they are.'],
- ['ผูกเทสต์กับเทสต์เคส','Link tests to cases','ใส่ tag อย่าง <code>@TC-142</code> ในชื่อเทสต์ เทสต์ที่ไม่มี tag จะถูกนำเข้าให้อัตโนมัติ','Add a tag like <code>@TC-142</code> to a test title. Untagged tests are imported for you.'],
- ['รันใน CI ตามปกติ','Run CI as usual','ผล trace และวิดีโอส่งเข้ามาเอง เทสต์ที่พังเปิดเป็นบั๊กได้ในคลิกเดียว','Results, traces and videos arrive on their own. Turn any failure into a bug in one click.'],
+ ['ติดตั้ง reporter','Install the reporter','เพิ่ม npm package หนึ่งตัวและ API key โดยไม่ต้องแก้ Test เดิม','Add one npm package and an API key. Your existing tests stay as they are.'],
+ ['ผูก Test กับ Test case','Link tests to cases','ใส่ tag อย่าง <code>@TC-142</code> ในชื่อ Test Test ที่ไม่มี tag จะถูกนำเข้าให้อัตโนมัติ','Add a tag like <code>@TC-142</code> to a test title. Untagged tests are imported for you.'],
+ ['Run ใน CI ตามปกติ','Run CI as usual','ผล trace และ Video ส่งเข้ามาเอง Test ที่พังเปิดเป็น Bug ได้ใน Click เดียว','Results, traces and videos arrive on their own. Turn any failure into a bug in one click.'],
 ].map(([a,b,c,d])=>`<li><div><h3>${t(a,b)}</h3><p>${t(c,d)}</p></div></li>`).join('');
 
 document.getElementById('plans').innerHTML=[
- {now:1,tag:t('เปิดใช้แล้ว','Available now'),name:t('ฟรีช่วงเปิดตัว','Launch'),p:t('ฟรี','Free'),who:t('ทุกฟีเจอร์ ไม่ต้องใช้บัตรเครดิต','Every feature, no credit card'),
-  f:[t('เทสต์เคสและผลรันไม่จำกัด','Unlimited cases and runs'),t('เชื่อม Playwright และ CI ได้ทุกเจ้า','Playwright and any CI'),t('ตรวจจับเทสต์ flaky','Flaky test detection'),t('แจ้งเตือนผ่าน Slack และ LINE','Slack and LINE alerts')],b:t('เริ่มใช้ฟรี','Start free')},
+ {now:1,tag:t('เปิดใช้แล้ว','Available now'),name:t('ฟรีช่วงเปิดตัว','Launch'),p:t('ฟรี','Free'),who:t('ทุก Feature ไม่ต้องใช้ Credit card','Every feature, no credit card'),
+  f:[t('Test case และผล Run ไม่จำกัด','Unlimited cases and runs'),t('เชื่อม Playwright และ CI ได้ทุกเจ้า','Playwright and any CI'),t('ตรวจจับ Flaky test','Flaky test detection'),t('แจ้งเตือนผ่าน Slack และ LINE','Slack and LINE alerts')],b:t('เริ่มใช้ฟรี','Start free')},
  {tag:t('หลังช่วงเปิดตัว','After launch'),name:'Pro',p:`฿100<small>${t(' ต่อบัญชีต่อเดือน',' per account a month')}</small>`,who:t('แจ้งล่วงหน้าก่อนเริ่มเก็บเงิน','Advance notice before billing'),
-  f:[t('ทุกอย่างในแพ็กเกจฟรี','Everything in Launch'),t('เก็บประวัติผลรันได้นานขึ้น','Longer run history'),t('ส่งออกรายงานรีลีสเป็น PDF','Release reports as PDF'),t('ทีมซัพพอร์ตตอบเป็นภาษาไทย','Support in Thai')],b:t('แจ้งฉันเมื่อเปิด','Notify me')},
+  f:[t('ทุกอย่างใน Free plan','Everything in Launch'),t('เก็บประวัติผล Run ได้นานขึ้น','Longer run history'),t('ส่งออกรายงาน Release เป็น PDF','Release reports as PDF'),t('ทีม Support ตอบเป็นภาษาไทย','Support in Thai')],b:t('แจ้งฉันเมื่อเปิด','Notify me')},
 ].map(p=>`<div class="plan${p.now?' now':''}"><span class="tag">${p.tag}</span><h3>${p.name}</h3><div class="p">${p.p}</div><p class="who">${p.who}</p><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn${p.now?'':' ghost'}" href="#early">${p.b}</a></div>`).join('');
 
 document.getElementById('qa').innerHTML=[
- ['ต้องแก้เทสต์ Playwright เดิมไหม?','Do I have to change my Playwright tests?','ไม่ต้อง แค่เพิ่ม reporter ใน config ส่วน tag ที่ผูกกับเทสต์เคสจะใส่หรือไม่ก็ได้','No. You add a reporter to your config. Tags that link tests to cases are optional.'],
- ['ใช้กับ CI ตัวไหนได้บ้าง?','Which CI systems work?','ทุก CI ที่รัน Playwright ได้ เช่น GitHub Actions, GitLab CI, Jenkins, CircleCI และ Azure Pipelines','Any CI that runs Playwright, including GitHub Actions, GitLab CI, Jenkins, CircleCI and Azure Pipelines.'],
- ['นำเข้าเทสต์เคสจาก Excel ได้ไหม?','Can I import cases from Excel?','ได้ นำเข้าจาก CSV หรือ Excel แล้วจับคู่คอลัมน์กับขั้นตอน ผลที่คาดหวัง และ tag','Yes. Import CSV or Excel and map the columns to steps, expected results and tags.'],
- ['ฟรีถึงเมื่อไหร่?','How long is it free?','ฟรีตลอดช่วงเปิดตัว ก่อนเริ่มเก็บ 100 บาทต่อบัญชีต่อเดือน เราจะแจ้งล่วงหน้าทางอีเมล','For the whole launch period. We will email you well before Pro billing of 100 THB per account a month starts.'],
- ['รองรับเทสต์แบบ manual ด้วยไหม?','Does it handle manual testing?','รองรับ เทสต์ manual และ automation อยู่ในแผนเดียวกัน รายงานรีลีสจึงครอบคลุมทั้งสองแบบ','Yes. Manual and automated cases share plans, so one release report covers both.'],
+ ['ต้องแก้ Test Playwright เดิมไหม?','Do I have to change my Playwright tests?','ไม่ต้อง แค่เพิ่ม reporter ใน config ส่วน tag ที่ผูกกับ Test case จะใส่หรือไม่ก็ได้','No. You add a reporter to your config. Tags that link tests to cases are optional.'],
+ ['ใช้กับ CI ตัวไหนได้บ้าง?','Which CI systems work?','ทุก CI ที่ Run Playwright ได้ เช่น GitHub Actions, GitLab CI, Jenkins, CircleCI และ Azure Pipelines','Any CI that runs Playwright, including GitHub Actions, GitLab CI, Jenkins, CircleCI and Azure Pipelines.'],
+ ['นำเข้า Test case จาก Excel ได้ไหม?','Can I import cases from Excel?','ได้ นำเข้าจาก CSV หรือ Excel แล้วจับคู่ Column กับขั้นตอน ผลที่คาดหวัง และ tag','Yes. Import CSV or Excel and map the columns to steps, expected results and tags.'],
+ ['ฟรีถึงเมื่อไหร่?','How long is it free?','ฟรีตลอดช่วงเปิดตัว ก่อนเริ่มเก็บ 100 บาทต่อบัญชีต่อเดือน เราจะแจ้งล่วงหน้าทาง Email','For the whole launch period. We will email you well before Pro billing of 100 THB per account a month starts.'],
+ ['รองรับ Manual test ด้วยไหม?','Does it handle manual testing?','รองรับ Test manual และ automation อยู่ในแผนเดียวกัน รายงาน Release จึงครอบคลุมทั้งสองแบบ','Yes. Manual and automated cases share plans, so one release report covers both.'],
 ].map(([a,b,c,d])=>`<details><summary>${t(a,b)}</summary><p>${t(c,d)}</p></details>`).join('');
 
-const ph={th:'อีเมลที่ทำงาน',en:'Work email'};
+const ph={th:'Email ที่ทำงาน',en:'Work email'};
 const setLang=l=>{
   const h=document.documentElement;h.dataset.lang=l;h.lang=l;
   document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
@@ -475,7 +475,7 @@ document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',a
 document.getElementById('f').addEventListener('submit',e=>{
   e.preventDefault();
   const th=document.documentElement.dataset.lang==='th', v=document.getElementById('email').value.trim(), m=document.getElementById('msg');
-  m.textContent=/^\S+@\S+\.\S+$/.test(v)?(th?'ได้รับอีเมลแล้ว (ฉบับร่าง: ยังไม่ได้บันทึกจริง)':'Got it (draft: emails are not saved yet)'):(th?'กรอกอีเมลให้ครบ เช่น name@company.com':'Enter a full email, like name@company.com');
+  m.textContent=/^\S+@\S+\.\S+$/.test(v)?(th?'ได้รับ Email แล้ว (ฉบับร่าง: ยังไม่ได้บันทึกจริง)':'Got it (draft: emails are not saved yet)'):(th?'กรอก Email ให้ครบ เช่น name@company.com':'Enter a full email, like name@company.com');
 });
 }
 </script>
